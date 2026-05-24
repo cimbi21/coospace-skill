@@ -1,0 +1,90 @@
+topics:
+  - topic: szkript_teszt02
+    id: szkript_teszt_02
+    score: 6
+    questions:
+      - question: Az alábbi kód alapján döntsd el az állításokról, hogy igazak vagy hamisak (a program futása után)!
+        id: OOP_DOG
+        type: code
+        file: kod/szkript02/01.py
+        correct:
+          - 'A program futási hiba mentesen lefut'
+          - 'Az eredmeny1 értéke 5 lesz'
+          - 'Az eredmeny2 értéke False lesz'
+          - 'Az eredmeny3 értéke True lesz'
+          - 'Az eredmeny4 értéke False lesz'
+          - 'Az eredmeny5 értéke "Buksi: Vau vau!" lesz'
+          - 'A dog1 kora a két birthday() hívás után 5 lesz, mert 3 + 1 + 1 = 5'
+          - 'Az eredmeny2 azért False, mert 5 nem nagyobb 8-nál'
+          - 'Az eredmeny3 azért True, mert dog2 kora 10, ami nagyobb 8-nál'
+          - 'Az eredmeny4 azért False, mert vaccinated alapértelmezett értéke False, és nem változtattuk meg'
+          - 'A dog1 és dog2 egymástól független objektumok'
+          - 'A birthday() az age attribútumot 1-gyel növeli minden hívásnál'
+          - 'A bark() return-nel adja vissza az értéket, nem print()-tel'
+          - 'Az is_old() egy logikai metódus – True-t vagy False-t ad vissza'
+        incorrect:
+          - 'Az eredmeny1 értéke 3 lesz, mert a birthday() nem módosítja az age-t'
+          - 'Az eredmeny2 értéke True lesz, mert dog1 kora 5, ami pozitív szám'
+          - 'Az eredmeny3 értéke False lesz, mert dog2 kora nem változott'
+          - 'Az eredmeny4 értéke True lesz, mert dog2.vaccinated True'
+          - 'Az eredmeny5 értéke "Rex: Vau vau!" lesz'
+          - 'A birthday() egy új Dog objektumot hoz létre a megnövelt korral'
+          - 'A self paramétert manuálisan kell megadni a metódus hívásakor'
+          - 'Az is_old() módosítja az age attribútumot'
+          - 'A vaccinated=False alapértelmezett értéket kötelező minden példányosításnál megadni'
+
+      - question: Az alábbi kód alapján döntsd el az állításokról, hogy igazak vagy hamisak (a program futása után)!
+        id: OOP_BANKACCOUNT
+        type: code
+        file: kod/szkript02/02.py
+        correct:
+          - 'A program futási hiba mentesen lefut'
+          - 'Az eredmeny1 értéke True lesz'
+          - 'Az eredmeny2 értéke False lesz'
+          - 'Az eredmeny3 értéke 12000 lesz'
+          - 'Az eredmeny4 értéke 12000 lesz'
+          - 'Az eredmeny1 azért True, mert 3000 <= 12000, a kivét sikeres volt'
+          - 'Az eredmeny2 azért False, mert 20000 > 12000, a kivét sikertelen volt'
+          - 'Az eredmeny3 azért 12000, mert 10000 + 5000 - 3000 = 12000'
+          - 'Az account.balance = -500 nem módosít, mert a setter nem enged negatív értéket'
+          - 'Az eredmeny4 azért 12000, mert a balance = -500 nem változtatott'
+          - 'A @property dekorátor miatt account.balance úgy olvasható, mintha sima attribútum lenne'
+          - 'A @balance.setter dekorátor miatt account.balance = ... szintaxissal lehet értéket adni'
+          - 'A withdraw() False-t ad vissza, ha nincs elég fedezet'
+          - 'A withdraw() True-t ad vissza, ha a kivét sikeres volt'
+        incorrect:
+          - 'Az eredmeny1 értéke False lesz, mert a withdraw() mindig False-t ad vissza'
+          - 'Az eredmeny2 értéke True lesz, mert a withdraw() nem ellenőrzi az egyenleget'
+          - 'Az eredmeny3 értéke 15000 lesz, mert a withdraw() nem vonta le az összeget'
+          - 'Az eredmeny4 értéke -500 lesz, mert a balance = -500 felülírja az egyenleget'
+          - 'Az account.balance = -500 hibát dob futás közben'
+          - 'A withdraw(20000) kiveszi az összeget, és az egyenleg negatív lesz'
+          - 'A @balance.setter helyett @setter.balance a helyes szintaxis'
+          - 'A deposit() szintén ellenőrzi, hogy az összeg nem negatív'
+
+      - question: Az alábbi kód alapján döntsd el az állításokról, hogy igazak vagy hamisak (a program futása után)!
+        id: OOP_STUDENT
+        type: code
+        file: kod/szkript02/03.py
+        correct:
+          - 'A program futási hiba mentesen lefut'
+          - 'Az eredmeny1 értéke 3.2 lesz'
+          - 'Az eredmeny2 értéke False lesz'
+          - 'Az eredmeny3 értéke 5 lesz'
+          - 'Az eredmeny4 értéke 5 lesz'
+          - 'Az s1.gpa = 5.5 nem módosít, mert 5.5 > 5.0, ami érvénytelen'
+          - 'Az eredmeny2 azért False, mert 3.2 < 4.5'
+          - 'Az első advance_year() hívás 4-ről 5-re növeli a _year értékét, és 5-öt ad vissza'
+          - 'A második advance_year() hívás nem növel tovább, mert _year már 5 – de 5-öt ad vissza'
+          - 'Az eredmeny3 és eredmeny4 egyaránt 5, mert a második hívás sem lép túl az 5. éven'
+          - 'A @property dekorátor miatt s1.gpa úgy olvasható, mintha sima attribútum lenne'
+          - 'Az s1.gpa = ... szintaxis a @gpa.setter-t hívja meg'
+        incorrect:
+          - 'Az eredmeny1 értéke 4.8 lesz, mert a setter soha nem módosít'
+          - 'Az eredmeny1 értéke 5.5 lesz, mert az s1.gpa = 5.5 felülírja az értéket'
+          - 'Az eredmeny2 értéke True lesz, mert 3.2 pozitív szám'
+          - 'Az eredmeny3 értéke 4 lesz, mert az advance_year() nem fut le'
+          - 'Az eredmeny4 értéke 6 lesz, mert a második hívás is növel'
+          - 'Az eredmeny3 és eredmeny4 különböző értékek lesznek'
+          - 'Az s1.gpa = 5.5 hibát dob futás közben'
+          - 'Az advance_year() None-t ad vissza, mert nincs return'

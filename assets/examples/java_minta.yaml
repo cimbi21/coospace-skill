@@ -1,0 +1,26 @@
+topics:
+  - topic: java_oop_teszt
+    id: java_oop_teszt
+    score: 5
+    language: java
+    questions:
+      - question: Az alábbi Java kód alapján döntsd el az állításokról, hogy igazak vagy hamisak!
+        id: JAVA_ACCOUNT
+        type: code
+        file: kod/java_oop/Account.java
+        correct:
+          - 'A program futási hiba mentesen lefut'
+          - 'Az r1 értéke true lesz, mert 3000 <= 10000'
+          - 'Az r2 értéke false lesz, mert 20000 > 7000'
+          - 'Az r3 értéke 7000 lesz'
+          - 'A balance privát mező, csak metóduson keresztül érhető el'
+          - 'A withdraw() boolean értéket ad vissza'
+          - 'A getBalance() getter metódus a balance értékét adja vissza'
+          - 'A withdraw(20000) nem vonja le az összeget, mert nincs fedezet'
+        incorrect:
+          - 'Az r1 értéke false lesz, mert a withdraw mindig false-t ad'
+          - 'Az r2 értéke true lesz, mert a withdraw nem ellenőriz'
+          - 'Az r3 értéke 10000 lesz, mert a withdraw nem vont le semmit'
+          - 'Az r3 értéke -13000 lesz, mert mindkét kivét sikeres'
+          - 'A balance publikus mező, kívülről közvetlenül módosítható'
+          - 'A withdraw() void típusú, nem ad vissza értéket'
